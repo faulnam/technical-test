@@ -58,6 +58,7 @@
             <div class="bg-gray-50 rounded-md p-3 text-xs text-gray-600 space-y-1">
                 <div class="flex justify-between"><span>Admin:</span> <span class="font-mono">admin@example.com / password</span></div>
                 <div class="flex justify-between"><span>Approver:</span> <span class="font-mono">supervisor@example.com / password</span></div>
+                <div class="flex justify-between"><span>Approver:</span> <span class="font-mono">manager@example.com / password</span></div>
             </div>
         </div>
     </div>
